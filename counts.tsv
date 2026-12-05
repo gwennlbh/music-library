@@ -1,16 +1,16 @@
-15567	
+15594	
 105	deadmau5
 103	Mr. Bill
 90	Snail's House
 81	Max Cooper
 76	Radiohead
 72	Rival Consoles
-64	Porter Robinson
+65	Porter Robinson
 61	Sublab
 58	underscores
 58	No Mana
 53	Rone
-51	Ninajirachi
+52	Ninajirachi
 50	trentemøller
 48	Clark
 47	GoGo Penguin
@@ -155,6 +155,7 @@
 17	Bassvictim
 17	alt-J
 16	中村佳穂
+16	yeule
 16	tsubi club
 16	The Smile
 16	Swardy
@@ -174,7 +175,6 @@
 16	Cinnamon Chasers
 16	Bloc Party
 16	Apparat
-15	yeule
 15	Weval
 15	Tom Hodge
 15	Tiffany Day
@@ -331,6 +331,7 @@
  9	NewJeans
  9	Mr. J. Medeiros
  9	Mietze Conte
+ 9	MARiMARi
  9	Lorn
  9	LOOK MUM NO COMPUTER
  9	Kettel
@@ -353,6 +354,7 @@
  8	Yppah
  8	Yedgar
  8	Virtual Riot
+ 8	vi0let
  8	Tyler Duncan
  8	Tujiko Noriko
  8	Tricky
@@ -425,7 +427,6 @@
  7	Mura Masa
  7	Misc.Inc
  7	MIKA
- 7	MARiMARi
  7	Marek Hemmann
  7	Mac Miller
  7	Lily Allen
@@ -446,6 +447,7 @@
  7	Fine-Sir-1584660650
  7	Eprom
  7	Dead Astronauts
+ 7	Darcy Baylis
  7	Danny L Harle
  7	Daniel Allan
  7	Conrad.
@@ -470,15 +472,16 @@
  6	WRLD
  6	Wintergatan
  6	Voyage
- 6	vi0let
  6	Tipper
  6	TheFatRat
  6	The Hellp
  6	Synkro
  6	swedm®
  6	Siriusmo
+ 6	SILICONE VALLEY
  6	Sideluv
  6	Sayuri
+ 6	Saska
  6	salute
  6	ryscu
  6	Ryan Leahan
@@ -518,7 +521,6 @@
  6	fawn burke
  6	Everything Is Recorded
  6	Eurohead
- 6	Darcy Baylis
  6	Cö Shu Nie
  6	Casey MQ
  6	Caroline Polachek
@@ -554,11 +556,9 @@
  5	Slow Pulp
  5	Skysia
  5	Skepta
- 5	SILICONE VALLEY
  5	Shire T
  5	Sharks
  5	Serani Poji
- 5	Saska
  5	Sandhouse
  5	Sainte
  5	Ryan Davis
@@ -608,6 +608,7 @@
  5	CRUSH3d
  5	Coals
  5	Cid Rim
+ 5	Cat & Calmell
  5	camoufly
  5	Blusher
  5	biblemami
@@ -692,6 +693,7 @@
  4	phritz
  4	Phantogram
  4	Pedestrian Tactics
+ 4	Oxis
  4	Notaker
  4	Nosaj Thing
  4	Nora En Pure
@@ -699,6 +701,7 @@
  4	Nightmargin
  4	NERO
  4	Neil Cowley
+ 4	Muki
  4	Moses Yoofee Trio
  4	Morgan Page
  4	Monuman
@@ -742,6 +745,7 @@
  4	Imogen Heap
  4	ILĀ
  4	HUS
+ 4	horsegiirL
  4	Hayley Williams
  4	gyrofield
  4	Grimes
@@ -772,7 +776,6 @@
  4	Colleen D'agostino
  4	chloe moriondo
  4	Chet Porter
- 4	Cat & Calmell
  4	campthehills
  4	Bicep
  4	Barrie
@@ -820,7 +823,9 @@
  3	Tyler
  3	TWO LANES
  3	tsvaci
+ 3	Touching Ice
  3	Totorro
+ 3	torr
  3	Toro y Moi
  3	Tommy Villiers
  3	Tommy Trash
@@ -886,7 +891,6 @@
  3	Paris Prestige
  3	pale fortress
  3	Oyeme
- 3	Oxis
  3	Oxia
  3	Ouri
  3	Otherwish
@@ -908,7 +912,6 @@
  3	Nettspend
  3	Neil Cowley Trio
  3	Murcof
- 3	Muki
  3	Mount Kimbie
  3	Morcheeba
  3	monty.pk
@@ -996,7 +999,6 @@
  3	i_o
  3	Hyper Potions
  3	Hudson Mohawke
- 3	horsegiirL
  3	Horace Andy
  3	Hiromi
  3	Hex Cougar
@@ -1140,6 +1142,7 @@
  2	Xguiz
  2	wzrdd
  2	Worldpeace DMT
+ 2	Wolf Cutt
  2	Wolf Alice
  2	wiv
  2	With a Smile
@@ -1185,8 +1188,6 @@
  2	Trevor Alan Gomes
  2	trauma ray
  2	ToyTree
- 2	Touching Ice
- 2	torr
  2	Tora
  2	Tor
  2	Tom Frane
@@ -1484,6 +1485,7 @@
  2	Medyk
  2	Mechatok
  2	McCall
+ 2	Mayvi
  2	Maysev
  2	Max Day
  2	Maverick Sabre
@@ -1725,6 +1727,7 @@
  2	F.O.O.L
  2	Ezra Collective
  2	Exist Strategy
+ 2	Evar
  2	Evan Duffy
  2	Evalyn
  2	EVADE FROM 宇宙
@@ -1905,6 +1908,7 @@
  2	Auvic
  2	Audien
  2	Audialist
+ 2	atlgrandma
  2	Atlas in Motion
  2	ASHE
  2	Ash Nova
@@ -2911,6 +2915,7 @@
  1	Rogue
  1	Rodg
  1	Rod Stewart
+ 1	Rocket Rese
  1	Rocco
  1	Robyn Hood
  1	Robustt
@@ -3523,7 +3528,6 @@
  1	MC Adad
  1	MB
  1	Maz
- 1	Mayvi
  1	Mayn
  1	MAYLYN
  1	Maygo
@@ -4335,6 +4339,7 @@
  1	Hayley Stewart
  1	Hayden James
  1	HAWAII SLIM
+ 1	havemorals
  1	Hava
  1	Haute & Freddy
  1	Hauschka
@@ -4461,6 +4466,7 @@
  1	Genix
  1	Genius Of Time
  1	Genevieve Artadi
+ 1	Genesis Owusu
  1	Generacja JAZZ
  1	Gen Hoshino
  1	Gemie
@@ -4569,6 +4575,7 @@
  1	Fishmans
  1	Finding Mero
  1	Fimiguerrero
+ 1	FILLY
  1	Filiz
  1	Fifi
  1	Fiete
@@ -4627,7 +4634,6 @@
  1	Evian Christ
  1	Evernew
  1	EvenS
- 1	Evar
  1	EVAN GIIA
  1	Eva Grace
  1	ev.exi
@@ -4646,6 +4652,7 @@
  1	Eric Carmen The Non Binary Sandman
  1	Eran Hersh
  1	Equador
+ 1	EQ
  1	Ephixa
  1	Enzo Bennet
  1	Enui
@@ -4795,6 +4802,7 @@
  1	DJ Oskar
  1	DJ Okawari
  1	DJ NOT SKYBREAK
+ 1	DJ NOT PORTER ROBINSON
  1	DJ Lostboi
  1	DJ Limited
  1	DJ Kayz
@@ -5388,7 +5396,6 @@
  1	Atrice
  1	ATOEM
  1	Atli Örvarsson
- 1	atlgrandma
  1	Atlantic Chill
  1	Athian Akec
  1	Atelier
