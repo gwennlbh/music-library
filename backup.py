@@ -47,8 +47,6 @@ if "last_run" in tokens:
         )
         sys.exit(0)
 
-tokens["last_run"] = datetime.now().timestamp()
-(here / "secrets.json").write_text(json.dumps(tokens), encoding="utf8")
 
 gitignore = Path(".gitignore")
 
@@ -252,3 +250,6 @@ print("⋆𐙚₊˚⊹♡ Beaming up to github ⋆౨ৎ˚⟡˖ ࣪")
 run(["git", "commit", "-m", "update"], capture_output=True)
 run(["git", "pull", "--autostash"], capture_output=True)
 run(["git", "push"], capture_output=True)
+
+tokens["last_run"] = datetime.now().timestamp()
+(here / "secrets.json").write_text(json.dumps(tokens), encoding="utf8")
